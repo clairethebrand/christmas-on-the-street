@@ -1,2 +1,3 @@
-# christmas-on-the-street
-Christmas on the Street, a Claire Impacts outreach.
+# Christmas on the Street
+
+A Claire Impacts outreach.
